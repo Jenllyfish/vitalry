@@ -48,8 +48,12 @@ padding-left: 2rem;
 
 }
 
-p {
- text-align: left;
+.blurb {
+ text-align: center;
   margin-left: 6rem;
   margin-right: 8rem;
+}
+
+.buy{
+  margin-left: 24.125rem;
 }
